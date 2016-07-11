@@ -132,7 +132,7 @@ public class JobController {
 }
 ```
 
-If you use Spring Scheduling and quartz at the same time, you can register `org.shihyu.clustering.scheduler.ScheduleManagers`, and make it ***primary*** to take over control.
+If you use Spring Scheduling and Quartz at the same time, you can register `org.shihyu.clustering.scheduler.ScheduleManagers`, and make it ***primary*** to take over control.
 
 ```xml
 <bean id="scheduleManager" 
